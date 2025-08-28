@@ -1,0 +1,23 @@
+[
+  {
+    "account": 273406211,
+    "password": "##############",
+    "server": "Exness-MT5Trial6",
+    "path": "C:/Program Files/MT5_1/terminal64.exe",
+    "scale": 1.5
+  },
+    {
+    "account": 272123399,
+    "password": "##############",
+    "server": "Exness-MT5Trial14",
+    "path": "C:/Program Files/MT5_2/terminal64.exe",
+    "scale": 2
+  },
+      {
+    "account": 269635302,
+    "password": "##############",
+    "server": "Exness-MT5Trial17",
+    "path": "C:/Program Files/MT5_3/terminal64.exe",
+    "scale": 0.5
+  }
+]
